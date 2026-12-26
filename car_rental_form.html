@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Car-Rental-Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="car_rental_form.css">
+
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <h1>Car Rental Form</h1>
+
+        <form method="get" target="_blank">
+
+            <!-- Personal Information -->
+
+            <label>Full Name :</label>
+            <input type="text" name="fullname" placeholder="Enter your full name" required>
+            <br><br>
+
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number :</label>
+            <input type="tel" name="mobile" placeholder="Enter mobile number" required>
+            <br><br>
+
+            <label>Date of Birth :</label>
+            <input type="date" name="dob">
+            <br><br>
+
+
+            <!-- Rental Location -->
+
+            <label>Pickup City :</label>
+            <input type="text" name="pickup_city" placeholder="Enter pickup city" required>
+            <br><br>
+
+            <label>Pickup Location :</label>
+            <input type="text" name="pickup_location" placeholder="Enter pickup location" required>
+            <br><br>
+
+            <label>Drop-off City :</label>
+            <input type="text" name="drop_city" placeholder="Enter drop-off city" required>
+            <br><br>
+
+            <label>Drop-off Location :</label>
+            <input type="text" name="drop_location" placeholder="Enter drop-off location" required>
+            <br><br>
+
+
+            <!-- Rental Details -->
+
+            <label>Pickup Date :</label>
+            <input type="date" name="pickup_date" required>
+            <br><br>
+
+            <label>Pickup Time :</label>
+            <input type="time" name="pickup_time" required>
+            <br><br>
+
+            <label>Return Date :</label>
+            <input type="date" name="return_date" required>
+            <br><br>
+
+            <label>Return Time :</label>
+            <input type="time" name="return_time" required>
+            <br><br>
+
+
+            <!-- Car Preferences -->
+
+            <label>Car Type :</label>
+            <select name="car_type" required>
+                <option value="">Select Car Type</option>
+                <option>Hatchback</option>
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>MUV</option>
+                <option>Luxury Car</option>
+                <option>Electric Car</option>
+            </select>
+            <br><br>
+
+            <label>Transmission Type :</label>
+            <input type="radio" name="transmission" value="Manual">
+            <label>Manual</label>
+
+            <input type="radio" name="transmission" value="Automatic">
+            <label>Automatic</label>
+            <br><br>
+
+            <label>Fuel Type :</label>
+            <select name="fuel">
+                <option value="">Select Fuel Type</option>
+                <option>Petrol</option>
+                <option>Diesel</option>
+                <option>CNG</option>
+                <option>Electric</option>
+                <option>Hybrid</option>
+            </select>
+            <br><br>
+
+            <label>Number of Passengers :</label>
+            <input type="number" name="passengers" min="1" max="8" value="1">
+            <br><br>
+
+
+            <!-- Rental Preferences -->
+
+            <label>Rental Type :</label>
+            <input type="radio" name="rental_type" value="Self Drive">
+            <label>Self Drive</label>
+
+            <input type="radio" name="rental_type" value="With Driver">
+            <label>With Driver</label>
+            <br><br>
+
+            <label>Additional Requirements :</label>
+            <textarea name="requirements" rows="4" placeholder="Enter your requirements"></textarea>
+            <br><br>
+
+
+            <!-- Payment Method -->
+
+            <label>Payment Method :</label>
+
+            <input type="radio" name="payment" value="UPI">
+            <label>UPI</label>
+
+            <input type="radio" name="payment" value="Credit Card">
+            <label>Credit Card</label>
+
+            <input type="radio" name="payment" value="Debit Card">
+            <label>Debit Card</label>
+
+            <input type="radio" name="payment" value="Net Banking">
+            <label>Net Banking</label>
+
+            <br><br>
+
+
+            <!-- Buttons -->
+
+            <button type="submit">Submit Booking</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+    </body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tour-Package-Booking</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="tour_package_form.css">
+
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <h1>Tour Package Booking</h1>
+
+        <p class="intro">
+            Choose your favourite travel package and get ready for an unforgettable journey with YATRA.
+        </p>
+
+        <form method="get" target="_blank">
+
+            <!-- Personal Information -->
+
+            <h2>Personal Information</h2>
+
+            <label>Full Name :</label>
+            <input type="text" name="fullname" placeholder="Enter your full name" required>
+            <br><br>
+
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number :</label>
+            <input type="tel" name="mobile" placeholder="Enter mobile number" required>
+            <br><br>
+
+            <label>Country :</label>
+            <select name="country" required>
+                <option value="">Select Country</option>
+                <option>India</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>United Arab Emirates</option>
+                <option>Switzerland</option>
+                <option>France</option>
+                <option>Italy</option>
+                <option>Germany</option>
+                <option>Japan</option>
+                <option>Thailand</option>
+                <option>Singapore</option>
+                <option>Malaysia</option>
+                <option>Indonesia</option>
+                <option>Australia</option>
+                <option>Canada</option>
+                <option>New Zealand</option>
+                <option>Maldives</option>
+                <option>Nepal</option>
+                <option>Sri Lanka</option>
+                <option>South Africa</option>
+            </select>
+            <br><br>
+
+
+            <!-- Package Selection -->
+
+            <h2>Package Details</h2>
+
+            <label>Select Package :</label>
+            <select name="package" required>
+                <option value="">Choose Your Package</option>
+
+                <optgroup label="Popular Domestic Packages">
+                    <option>Kashmir Paradise</option>
+                    <option>Kerala Nature Escape</option>
+                    <option>Royal Rajasthan Tour</option>
+                    <option>Golden Triangle Tour</option>
+                </optgroup>
+
+                <optgroup label="International Getaways">
+                    <option>Bali Tropical Getaway</option>
+                    <option>Dubai City Explorer</option>
+                    <option>Thailand Island Escape</option>
+                    <option>Singapore City Lights</option>
+                </optgroup>
+
+                <optgroup label="Special Travel Experiences">
+                    <option>Himalayan Adventure</option>
+                    <option>Gujarat Heritage & Desert Tour</option>
+                    <option>Switzerland Dream Tour</option>
+                    <option>Seven Wonders of the World Tour</option>
+                </optgroup>
+
+            </select>
+            <br><br>
+
+            <label>Travel Type :</label>
+            <input type="radio" name="travel_type" value="Domestic">
+            <label>Domestic</label>
+
+            <input type="radio" name="travel_type" value="International">
+            <label>International</label>
+            <br><br>
+
+
+            <!-- Travel Details -->
+
+            <h2>Travel Details</h2>
+
+            <label>Departure City :</label>
+            <input type="text" name="departure_city" placeholder="Enter departure city" required>
+            <br><br>
+
+            <label>Departure Date :</label>
+            <input type="date" name="departure_date" required>
+            <br><br>
+
+            <label>Return Date :</label>
+            <input type="date" name="return_date" required>
+            <br><br>
+
+            <label>Number of Adults :</label>
+            <input type="number" name="adults" min="1" max="20" value="1">
+            <br><br>
+
+            <label>Number of Children :</label>
+            <input type="number" name="children" min="0" max="20" value="0">
+            <br><br>
+
+
+            <!-- Accommodation Preferences -->
+
+            <h2>Accommodation Preferences</h2>
+
+            <label>Hotel Category :</label>
+            <select name="hotel_category">
+                <option value="">Select Hotel Category</option>
+                <option>3 Star</option>
+                <option>4 Star</option>
+                <option>5 Star</option>
+                <option>Luxury Hotel</option>
+            </select>
+            <br><br>
+
+            <label>Room Type :</label>
+            <select name="room_type">
+                <option value="">Select Room Type</option>
+                <option>Single Room</option>
+                <option>Double Room</option>
+                <option>Deluxe Room</option>
+                <option>Suite</option>
+            </select>
+            <br><br>
+
+
+            <!-- Additional Requirements -->
+
+            <h2>Additional Information</h2>
+
+            <label>Special Requirements :</label>
+            <textarea name="requirements" rows="4" placeholder="Enter your requirements"></textarea>
+            <br><br>
+
+
+            <!-- Payment Method -->
+
+            <h2>Payment Information</h2>
+
+            <label>Payment Method :</label>
+
+            <input type="radio" name="payment" value="UPI">
+            <label>UPI</label>
+
+            <input type="radio" name="payment" value="Credit Card">
+            <label>Credit Card</label>
+
+            <input type="radio" name="payment" value="Debit Card">
+            <label>Debit Card</label>
+
+            <input type="radio" name="payment" value="Net Banking">
+            <label>Net Banking</label>
+
+            <input type="radio" name="payment" value="Pay Later">
+            <label>Pay Later</label>
+
+            <br><br>
+
+
+            <!-- Buttons -->
+
+            <button type="submit">Submit Booking</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+    </body>
+</html>

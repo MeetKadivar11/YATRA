@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Train-Booking-Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="train_booking_form.css">
+
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <h1>Train Booking Form</h1>
+
+        <form method="get" target="_blank">
+
+            <!-- Personal Information -->
+
+            <label>Full Name :</label>
+            <input type="text" name="fullname" placeholder="Enter your full name" required>
+            <br><br>
+
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number :</label>
+            <input type="tel" name="mobile" placeholder="Enter mobile number" required>
+            <br><br>
+
+            <label>Date of Birth :</label>
+            <input type="date" name="dob">
+            <br><br>
+
+
+            <!-- Journey Details -->
+
+            <label>From (Departure Station) :</label>
+            <input type="text" name="from" placeholder="Enter departure station" required>
+            <br><br>
+
+            <label>To (Destination Station) :</label>
+            <input type="text" name="to" placeholder="Enter destination station" required>
+            <br><br>
+
+            <label>Journey Date :</label>
+            <input type="date" name="journey_date" required>
+            <br><br>
+
+            <label>Journey Type :</label>
+            <input type="radio" name="journey_type" value="One Way">
+            <label>One Way</label>
+
+            <input type="radio" name="journey_type" value="Round Trip">
+            <label>Round Trip</label>
+            <br><br>
+
+
+            <!-- Train Preferences -->
+
+            <label>Travel Class :</label>
+            <select name="travel_class" required>
+                <option value="">Select Travel Class</option>
+                <option>Sleeper (SL)</option>
+                <option>Second Sitting (2S)</option>
+                <option>AC Chair Car (CC)</option>
+                <option>Third AC (3A)</option>
+                <option>Second AC (2A)</option>
+                <option>First AC (1A)</option>
+            </select>
+            <br><br>
+
+            <label>Quota :</label>
+            <select name="quota">
+                <option value="">Select Quota</option>
+                <option>General</option>
+                <option>Tatkal</option>
+                <option>Ladies</option>
+                <option>Senior Citizen</option>
+            </select>
+            <br><br>
+
+
+            <!-- Passenger Details -->
+
+            <label>Number of Adults :</label>
+            <input type="number" name="adults" min="1" max="6" value="1">
+            <br><br>
+
+            <label>Number of Children :</label>
+            <input type="number" name="children" min="0" max="6" value="0">
+            <br><br>
+
+            <label>Seat Preference :</label>
+            <select name="seat_preference">
+                <option value="">Select Seat Preference</option>
+                <option>Lower Berth</option>
+                <option>Middle Berth</option>
+                <option>Upper Berth</option>
+                <option>Side Lower</option>
+                <option>Side Upper</option>
+                <option>No Preference</option>
+            </select>
+            <br><br>
+
+
+            <!-- Additional Information -->
+
+            <label>Special Requirements :</label>
+            <textarea name="requirements" rows="4" placeholder="Enter your requirements"></textarea>
+            <br><br>
+
+
+            <!-- Payment Method -->
+
+            <label>Payment Method :</label>
+
+            <input type="radio" name="payment" value="UPI">
+            <label>UPI</label>
+
+            <input type="radio" name="payment" value="Credit Card">
+            <label>Credit Card</label>
+
+            <input type="radio" name="payment" value="Debit Card">
+            <label>Debit Card</label>
+
+            <input type="radio" name="payment" value="Net Banking">
+            <label>Net Banking</label>
+            <br><br>
+
+
+            <!-- Buttons -->
+
+            <button type="submit">Submit Booking</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+    </body>
+</html>

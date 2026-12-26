@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bus-Booking-Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="bus_booking_form.css">
+
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <h1>Bus Booking Form</h1>
+
+        <form method="get" target="_blank">
+
+            <!-- Personal Information -->
+
+            <label>Full Name :</label>
+            <input type="text" name="fullname" placeholder="Enter your full name" required>
+            <br><br>
+
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number :</label>
+            <input type="tel" name="mobile" placeholder="Enter mobile number" required>
+            <br><br>
+
+            <label>Date of Birth :</label>
+            <input type="date" name="dob">
+            <br><br>
+
+
+            <!-- Journey Details -->
+
+            <label>From (Departure City) :</label>
+            <input type="text" name="from" placeholder="Enter departure city" required>
+            <br><br>
+
+            <label>To (Destination City) :</label>
+            <input type="text" name="to" placeholder="Enter destination city" required>
+            <br><br>
+
+            <label>Journey Date :</label>
+            <input type="date" name="journey_date" required>
+            <br><br>
+
+            <label>Journey Type :</label>
+            <input type="radio" name="journey_type" value="One Way">
+            <label>One Way</label>
+
+            <input type="radio" name="journey_type" value="Round Trip">
+            <label>Round Trip</label>
+            <br><br>
+
+
+            <!-- Bus Preferences -->
+
+            <label>Bus Type :</label>
+            <select name="bus_type" required>
+                <option value="">Select Bus Type</option>
+                <option>AC Sleeper</option>
+                <option>Non-AC Sleeper</option>
+                <option>AC Seater</option>
+                <option>Non-AC Seater</option>
+                <option>Volvo AC</option>
+                <option>Electric Bus</option>
+            </select>
+            <br><br>
+
+            <label>Travel Operator :</label>
+            <select name="operator">
+                <option value="">Select Operator</option>
+                <option>GSRTC</option>
+                <option>MSRTC</option>
+                <option>RSRTC</option>
+                <option>Private Bus Operator</option>
+                <option>Any Available Operator</option>
+            </select>
+            <br><br>
+
+            <label>Boarding Point :</label>
+            <input type="text" name="boarding" placeholder="Enter boarding point" required>
+            <br><br>
+
+            <label>Dropping Point :</label>
+            <input type="text" name="dropping" placeholder="Enter dropping point" required>
+            <br><br>
+
+
+            <!-- Passenger Details -->
+
+            <label>Number of Adults :</label>
+            <input type="number" name="adults" min="1" max="6" value="1">
+            <br><br>
+
+            <label>Number of Children :</label>
+            <input type="number" name="children" min="0" max="6" value="0">
+            <br><br>
+
+            <label>Seat Preference :</label>
+            <select name="seat_preference">
+                <option value="">Select Seat Preference</option>
+                <option>Window Seat</option>
+                <option>Aisle Seat</option>
+                <option>Lower Berth</option>
+                <option>Upper Berth</option>
+                <option>No Preference</option>
+            </select>
+            <br><br>
+
+
+            <!-- Additional Information -->
+
+            <label>Special Requirements :</label>
+            <textarea name="requirements" rows="4" placeholder="Enter your requirements"></textarea>
+            <br><br>
+
+
+            <!-- Payment Method -->
+
+            <label>Payment Method :</label>
+
+            <input type="radio" name="payment" value="UPI">
+            <label>UPI</label>
+
+            <input type="radio" name="payment" value="Credit Card">
+            <label>Credit Card</label>
+
+            <input type="radio" name="payment" value="Debit Card">
+            <label>Debit Card</label>
+
+            <input type="radio" name="payment" value="Net Banking">
+            <label>Net Banking</label>
+
+            <br><br>
+
+
+            <!-- Buttons -->
+
+            <button type="submit">Submit Booking</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+    </body>
+</html>
